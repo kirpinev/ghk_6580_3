@@ -16,7 +16,7 @@ export const App = () => {
 
   const submit = () => {
     window.gtag("event", "6580_get_sub", {
-      variant_name: "6580_2",
+      variant_name: "6580_3",
     });
 
     LS.setItem(LSKeys.ShowThx, true);

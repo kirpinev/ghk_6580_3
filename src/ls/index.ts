@@ -1,5 +1,5 @@
 export const enum LSKeys {
-  ShowThx = "ab_show_thx_ghk_6580_2",
+  ShowThx = "ab_show_thx_ghk_6580_3",
 }
 
 export interface LSData {
