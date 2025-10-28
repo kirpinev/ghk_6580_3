@@ -71,10 +71,10 @@ export const App = () => {
             borderRadius: "16px",
           }}
         >
-          <img src={image9} alt="" height={35} />
           <Typography.Text view="primary-small">
             Кэшбэк 30% на продукты. Максимум — 1000 ₽ каждому
           </Typography.Text>
+          <img src={image9} alt="" height={35} />
         </div>
 
         <Gap size={40} />
